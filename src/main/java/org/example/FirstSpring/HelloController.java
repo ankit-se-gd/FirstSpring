@@ -21,7 +21,7 @@ public class HelloController {
     @PostMapping("/hello")
     public String HelloPost(@RequestBody String name){
         System.out.println("Hello, today is July 3, 2026, it is Friday !!!");
-        System.out.println("feature/new_branch");
+        System.out.println("feature request for Pull Request");
         return "Hello " + name +"!";
     }
 }
