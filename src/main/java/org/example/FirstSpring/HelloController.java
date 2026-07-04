@@ -22,6 +22,7 @@ public class HelloController {
     public String HelloPost(@RequestBody String name){
         System.out.println("Hello, today is July 3, 2026, it is Friday !!!");
         System.out.println("feature request for Pull Request");
+        System.out.println("changes in GitHub");
         return "Hello " + name +"!";
     }
 }
